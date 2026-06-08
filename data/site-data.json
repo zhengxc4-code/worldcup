@@ -1,0 +1,882 @@
+{
+  "updatedAt": "2026-06-08T23:00:10.542Z",
+  "source": "local-demo",
+  "analysisDate": "2026-06-08",
+  "analysisLabel": "2026-06-08 赛前情报日",
+  "sourcePolicy": {
+    "official": "赛程、场地、历史大赛赛果优先使用 FIFA、UEFA、各足协和中国体育彩票官方信息。",
+    "news": "新闻、伤病、首发预测可自动同步 RSS/API，但需要显示来源、时间和可信度。",
+    "rumor": "内讧、伤病传闻和更衣室消息只作为待核实风险信号，不写成确定事实。"
+  },
+  "sync": {
+    "mode": "scheduled",
+    "updatedAt": "2026-06-08T23:00:10.542Z",
+    "providers": [
+      "local-demo"
+    ],
+    "errors": []
+  },
+  "friendlies": [
+    {
+      "id": "friendly-2026-06-08-france-northern-ireland",
+      "date": "2026-06-08",
+      "competition": "International friendly",
+      "home": "France",
+      "away": "Northern Ireland",
+      "homeScore": 3,
+      "awayScore": 1,
+      "result": "France 3-1 Northern Ireland",
+      "source": "The Guardian results / Cadena SER",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "法国",
+        "北爱尔兰"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-08-netherlands-uzbekistan",
+      "date": "2026-06-08",
+      "competition": "International friendly",
+      "home": "Netherlands",
+      "away": "Uzbekistan",
+      "homeScore": 2,
+      "awayScore": 1,
+      "result": "Netherlands 2-1 Uzbekistan",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "荷兰",
+        "乌兹别克斯坦"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-07-argentina-honduras",
+      "date": "2026-06-07",
+      "competition": "International friendly",
+      "home": "Argentina",
+      "away": "Honduras",
+      "homeScore": 2,
+      "awayScore": 0,
+      "result": "Argentina 2-0 Honduras",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "阿根廷"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-07-morocco-norway",
+      "date": "2026-06-07",
+      "competition": "International friendly",
+      "home": "Morocco",
+      "away": "Norway",
+      "homeScore": 1,
+      "awayScore": 1,
+      "result": "Morocco 1-1 Norway",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "摩洛哥",
+        "挪威"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-06-brazil-egypt",
+      "date": "2026-06-06",
+      "competition": "International friendly",
+      "home": "Brazil",
+      "away": "Egypt",
+      "homeScore": 2,
+      "awayScore": 1,
+      "result": "Brazil 2-1 Egypt",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "巴西",
+        "埃及"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-06-england-new-zealand",
+      "date": "2026-06-06",
+      "competition": "International friendly",
+      "home": "England",
+      "away": "New Zealand",
+      "homeScore": 1,
+      "awayScore": 0,
+      "result": "England 1-0 New Zealand",
+      "source": "The Guardian results / Sky Sports",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "英格兰",
+        "新西兰"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-06-usa-germany",
+      "date": "2026-06-06",
+      "competition": "International friendly",
+      "home": "USA",
+      "away": "Germany",
+      "homeScore": 1,
+      "awayScore": 2,
+      "result": "USA 1-2 Germany",
+      "source": "The Guardian results / AP",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "美国",
+        "德国"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-06-belgium-tunisia",
+      "date": "2026-06-06",
+      "competition": "International friendly",
+      "home": "Belgium",
+      "away": "Tunisia",
+      "homeScore": 5,
+      "awayScore": 0,
+      "result": "Belgium 5-0 Tunisia",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "比利时",
+        "突尼斯"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-06-portugal-chile",
+      "date": "2026-06-06",
+      "competition": "International friendly",
+      "home": "Portugal",
+      "away": "Chile",
+      "homeScore": 2,
+      "awayScore": 1,
+      "result": "Portugal 2-1 Chile",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "葡萄牙"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-06-canada-ireland",
+      "date": "2026-06-06",
+      "competition": "International friendly",
+      "home": "Canada",
+      "away": "Rep of Ireland",
+      "homeScore": 1,
+      "awayScore": 1,
+      "result": "Canada 1-1 Rep of Ireland",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "加拿大"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-04-france-cote-divoire",
+      "date": "2026-06-04",
+      "competition": "International friendly",
+      "home": "France",
+      "away": "Côte d’Ivoire",
+      "homeScore": 1,
+      "awayScore": 2,
+      "result": "France 1-2 Côte d’Ivoire",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "法国",
+        "科特迪瓦"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-04-spain-iraq",
+      "date": "2026-06-04",
+      "competition": "International friendly",
+      "home": "Spain",
+      "away": "Iraq",
+      "homeScore": 1,
+      "awayScore": 1,
+      "result": "Spain 1-1 Iraq",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "西班牙",
+        "伊拉克"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-03-netherlands-algeria",
+      "date": "2026-06-03",
+      "competition": "International friendly",
+      "home": "Netherlands",
+      "away": "Algeria",
+      "homeScore": 0,
+      "awayScore": 1,
+      "result": "Netherlands 0-1 Algeria",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "荷兰",
+        "阿尔及利亚"
+      ]
+    },
+    {
+      "id": "friendly-2026-06-02-croatia-belgium",
+      "date": "2026-06-02",
+      "competition": "International friendly",
+      "home": "Croatia",
+      "away": "Belgium",
+      "homeScore": 0,
+      "awayScore": 2,
+      "result": "Croatia 0-2 Belgium",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "克罗地亚",
+        "比利时"
+      ]
+    },
+    {
+      "id": "friendly-2026-05-31-brazil-panama",
+      "date": "2026-05-31",
+      "competition": "International friendly",
+      "home": "Brazil",
+      "away": "Panama",
+      "homeScore": 6,
+      "awayScore": 2,
+      "result": "Brazil 6-2 Panama",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "巴西",
+        "巴拿马"
+      ]
+    },
+    {
+      "id": "friendly-2026-05-31-usa-senegal",
+      "date": "2026-05-31",
+      "competition": "International friendly",
+      "home": "USA",
+      "away": "Senegal",
+      "homeScore": 3,
+      "awayScore": 2,
+      "result": "USA 3-2 Senegal",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "美国",
+        "塞内加尔"
+      ]
+    },
+    {
+      "id": "friendly-2026-05-31-germany-finland",
+      "date": "2026-05-31",
+      "competition": "International friendly",
+      "home": "Germany",
+      "away": "Finland",
+      "homeScore": 4,
+      "awayScore": 0,
+      "result": "Germany 4-0 Finland",
+      "source": "The Guardian results",
+      "url": "https://www.theguardian.com/football/friendlies/results",
+      "teams": [
+        "德国"
+      ]
+    }
+  ],
+  "news": [
+    {
+      "id": "france-olise-hat-trick-2026-06-08",
+      "title": "法国赛前热身：奥利塞对北爱尔兰上演帽子戏法",
+      "summary": "媒体报道法国 3-1 击败北爱尔兰，Michael Olise 打进三球。该信息用于上调法国近期状态和右路威胁，但仍需等待世界杯首发名单确认。",
+      "source": "Cadena SER / Yahoo Sports",
+      "url": "https://cadenaser.com/nacional/2026/06/08/olise-avisa-antes-del-mundial-hat-trick-en-el-ultimo-partido-de-preparacion-de-la-seleccion-francesa-cadena-ser/",
+      "publishedAt": "2026-06-08T21:17:51.000Z",
+      "teams": [
+        "法国",
+        "北爱尔兰"
+      ],
+      "confidence": "媒体交叉确认"
+    },
+    {
+      "id": "usa-paraguay-fifa-fixture-2026-06-12",
+      "title": "FIFA 赛程：美国将在洛杉矶迎战巴拉圭",
+      "summary": "FIFA 赛程页显示美国 2026 世界杯首战为 6 月 12 日对阵巴拉圭，地点为 Los Angeles Stadium。",
+      "source": "FIFA",
+      "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/usa-world-cup-2026-fixtures-stadiums-matches",
+      "publishedAt": "2026-06-08T12:00:00.000Z",
+      "teams": [
+        "美国",
+        "巴拉圭"
+      ],
+      "confidence": "官方赛程"
+    },
+    {
+      "id": "demo-news-1",
+      "title": "赛前情报流已接入：伤病、首发、主帅发布会可自动同步",
+      "summary": "这是示例情报。部署后可由 RSS、体育数据 API 或人工审核后台自动写入。",
+      "source": "Local Demo",
+      "url": "",
+      "publishedAt": "2026-06-08T00:00:00.000Z",
+      "teams": [
+        "阿根廷",
+        "法国"
+      ],
+      "confidence": "示例"
+    },
+    {
+      "id": "demo-news-2",
+      "title": "风险提示：未经确认的内讧、伤病传闻需要标注来源与可信度",
+      "summary": "自动系统可以抓取新闻标题和来源，但建议把高风险信息标记为待核实，避免误导。",
+      "source": "Local Demo",
+      "url": "",
+      "publishedAt": "2026-06-08T00:00:00.000Z",
+      "teams": [],
+      "confidence": "规则"
+    }
+  ],
+  "groupStandings": [
+    {
+      "group": "A",
+      "teams": [
+        {
+          "name": "A1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "A2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "A3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "A4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "B",
+      "teams": [
+        {
+          "name": "B1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "B2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "B3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "B4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "C",
+      "teams": [
+        {
+          "name": "C1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "C2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "C3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "C4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "D",
+      "teams": [
+        {
+          "name": "D1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "D2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "D3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "D4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "E",
+      "teams": [
+        {
+          "name": "E1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "E2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "E3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "E4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "F",
+      "teams": [
+        {
+          "name": "F1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "F2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "F3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "F4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "G",
+      "teams": [
+        {
+          "name": "G1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "G2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "G3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "G4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "H",
+      "teams": [
+        {
+          "name": "H1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "H2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "H3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "H4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "I",
+      "teams": [
+        {
+          "name": "I1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "I2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "I3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "I4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "J",
+      "teams": [
+        {
+          "name": "J1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "J2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "J3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "J4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "K",
+      "teams": [
+        {
+          "name": "K1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "K2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "K3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "K4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    },
+    {
+      "group": "L",
+      "teams": [
+        {
+          "name": "L1 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "L2 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "L3 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        },
+        {
+          "name": "L4 待定",
+          "played": 0,
+          "win": 0,
+          "draw": 0,
+          "loss": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "points": 0
+        }
+      ]
+    }
+  ]
+}
